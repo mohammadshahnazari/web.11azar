@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Profile + Skills (progress bars)</title>
+  <link href="bootstrap-5.0.2-dist/css/bootstrap.css" rel="stylesheet">
+  <link rel="stylesheet" href="bootstrap-5.0.2-dist/css/bootstrap.css">
+
+</head>
+<body>
+
+<div class="container">
+
+
+  <div class="row align-items-center top-section mb-5">
+    <div class="col-md-4 text-center">
+      <img src="Saved Pictures/BlackFriday-Weblog.png" alt="profile" class="profile-img">
+    </div>
+    <div class="col-md-8">
+      <h1 class="fw-bold">Hello, I'm<br>John Doe</h1>
+      <p class="text-muted">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+    </div>
+  </div>
+
+
+  <div class="row g-4 mb-5">
+
+    <div class="col-md-4">
+      <div class="skill-card d-flex flex-column">
+        <div class="d-flex align-items-center justify-content-center mb-3">
+          <i class="bi bi-gear-fill skill-icon"></i>
+        </div>
+        <h5 class="text-center mb-3">Web Development</h5>
+
+        <div class="skill-line">
+          <div class="skill-label">Web</div>
+          <div class="skill-percent">80%</div>
+        </div>
+        <div class="progress mb-3">
+          <div class="progress-bar" role="progressbar" style="width:80%"></div>
+        </div>
+
+   
+        <div class="skill-line">
+          <div class="skill-label">Frontend</div>
+          <div class="skill-percent">60%</div>
+        </div>
+        <div class="progress mb-3">
+          <div class="progress-bar bg-dark" role="progressbar" style="width:60%"></div>
+        </div>
+
+ 
+        <div class="skill-line">
+          <div class="skill-label">Backend</div>
+          <div class="skill-percent">40%</div>
+        </div>
+        <div class="progress">
+          <div class="progress-bar bg-secondary" role="progressbar" style="width:40%"></div>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="col-md-4">
+      <div class="skill-card d-flex flex-column">
+        <div class="d-flex align-items-center justify-content-center mb-3">
+          <i class="bi bi-pencil-square skill-icon"></i>
+        </div>
+        <h5 class="text-center mb-3">Design</h5>
+
+        <div class="skill-line">
+          <div class="skill-label">UI/UX</div>
+          <div class="skill-percent">90%</div>
+        </div>
+        <div class="progress mb-3">
+          <div class="progress-bar" role="progressbar" style="width:90%"></div>
+        </div>
+
+        <div class="skill-line">
+          <div class="skill-label">Illustration</div>
+          <div class="skill-percent">80%</div>
+        </div>
+        <div class="progress mb-3">
+          <div class="progress-bar bg-dark" role="progressbar" style="width:80%"></div>
+        </div>
+
+        <div class="skill-line">
+          <div class="skill-label">Prototype</div>
+          <div class="skill-percent">90%</div>
+        </div>
+        <div class="progress">
+          <div class="progress-bar" role="progressbar" style="width:90%"></div>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="col-md-4">
+      <div class="skill-card d-flex flex-column">
+        <div class="d-flex align-items-center justify-content-center mb-3">
+          <i class="bi bi-bar-chart-line-fill skill-icon"></i>
+        </div>
+        <h5 class="text-center mb-3">Marketing</h5>
+
+        <div class="skill-line">
+          <div class="skill-label">SEO</div>
+          <div class="skill-percent">75%</div>
+        </div>
+        <div class="progress mb-3">
+          <div class="progress-bar" role="progressbar" style="width:75%"></div>
+        </div>
+
+        <div class="skill-line">
+          <div class="skill-label">Content</div>
+          <div class="skill-percent">55%</div>
+        </div>
+        <div class="progress mb-3">
+          <div class="progress-bar bg-dark" role="progressbar" style="width:55%"></div>
+        </div>
+
+        <div class="skill-line">
+          <div class="skill-label">Ads</div>
+          <div class="skill-percent">65%</div>
+        </div>
+        <div class="progress">
+          <div class="progress-bar bg-secondary" role="progressbar" style="width:65%"></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+
+  <div class="text-center text-muted mb-5">© 2025 John Doe</div>
+
+</div>
+
+<style>
+    body { background:#fafafa; font-family: "Segoe UI", Tahoma, sans-serif; color:#222; }
+    .top-section { padding:60px 0 40px; }
+    .profile-img {
+      width:220px; height:220px; border-radius:50%; object-fit:cover;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+    }
+    .skill-card {
+      background:#fff;
+      border:1px solid #ececec;
+      border-radius:12px;
+      padding:28px;
+      min-height: 260px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.03);
+    }
+    .skill-icon { font-size:34px; color:#333; }
+    .progress { height:10px; border-radius:8px; background:#eee; }
+    .progress .progress-bar { border-radius:8px; background:#222; }
+    .skill-line { display:flex; align-items:center; justify-content:space-between; margin-bottom:6px; }
+    .skill-label { font-size:14px; color:#333; }
+    .skill-percent { font-size:13px; color:#666; margin-left:12px; min-width:45px; text-align:right; }
+    @media (max-width:575px){
+      .profile-img { width:140px; height:140px; margin:auto; display:block; }
+      .top-section { padding-top:30px; }
+    }
+  </style>
+
+
+</body>
+</html>
